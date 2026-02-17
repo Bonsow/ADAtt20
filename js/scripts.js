@@ -25,7 +25,7 @@ for (let x = 0; x < reviews.length; x++) {
 
     for (let i = 1; i < reviews[x].stars; i++) {
         const starImg = document.createElement("img")
-        starImg.src = "../images/star.svg"
+        starImg.src = "./images/star.svg"
         reviewRating.appendChild(starImg)
     }
 
@@ -34,4 +34,5 @@ for (let x = 0; x < reviews.length; x++) {
     reviewCard.appendChild(reviewRating)
     reviewCard.appendChild(reviewText)
     cardDiv.appendChild(reviewCard)
+
 }
